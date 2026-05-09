@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CSUN Map Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="container">
+    <div id="quiz-panel">
+      <h1>Map Quiz</h1>
+      <h2>Please double click on the map the location of:</h2>
+
+      <p id="location-name">Click Button to Start</p>
+      <ul id="question-list">
+        <li id="question1"></li>
+        <li id="question2"></li>
+        <li id="question3"></li>
+        <li id="question4"></li>
+        <li id="question5"></li>
+        </ul>
+
+      <button id="start-btn">Start Quiz</button>
+
+      <h3 id="score"></h3>
+    </div>
+
+    <div id="map"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+  <script
+    async
+    defer
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCVwVGxUYH54-RXbn9CPgck7ar7W_MbOM8&callback=initMap">
+  </script>
+</body>
+</html>
